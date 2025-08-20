@@ -1,0 +1,170 @@
+/*home page*/
+#homebody{
+  background: linear-gradient(orange,black);
+}
+.navbar ul{
+  list-style-type: none;
+  display: flex;
+  gap: 10px;
+  margin: 0px;
+}
+.navbar a{
+  color: whitesmoke;
+  font-size: 25px;
+  text-align: center;
+  display: inline-block;
+  padding: 0px;
+  width: 72px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 20px;
+}
+#firsticon{
+  margin-left: 20%;
+}
+.icon{
+  width: 65px;
+  height: 65px;
+  display: flex;
+}
+.navbar a:hover{
+  background-color: lawngreen;
+}
+.button{
+  background-color: orange;
+  color: black;
+  border-radius: 20px;
+  padding: 40px;
+  font-size: 35px;
+  font-weight: bolder;
+  text-align: center;
+  cursor: pointer;
+}
+.description{
+  color: lawngreen;
+  font-size: 25px;
+  font-weight: bold;
+}
+.campus a{
+  text-decoration: none;
+}
+.campus{
+  border: 4px outset deepskyblue;
+  padding: 2px;
+  border-radius: 20px;
+  display: inline-block;
+  background-color: black;
+}
+.partners{
+  width: 200px;
+  height: 200px;
+  display: inline-block;
+  text-align: 50%;
+}
+.position{
+  position: relative;
+  width: 200px;
+  max-width: 500px;
+}
+.position img{
+  display: block;
+  width: 700px;
+  height: 700px;
+}
+.position p{
+  position: absolute;
+  width: 120px;
+  height: 100px;
+  top: 5%;
+  left: 50%;
+  color: gold;
+  font-size: 45px;
+  font-weight: bolder;
+}
+.intakes button{
+  position: absolute;
+  bottom: -3%;
+  left: 10px;
+}
+.footer{
+  border: 3px solid lawngreen;
+  width: 20px;
+  display: inline-block;
+  height: 20 px;
+}
+.container2{
+  display: inline-block;
+}
+.fti{
+text-align: center;
+}
+.aboutai pre{
+  position: absolute;
+  top: 90%;
+  left: 10%;
+  color: orangered;
+}
+.aboutquality{
+  border: 9px outset goldenrod;
+  background-color: whitesmoke;
+  color: black;
+  border-radius: 20px;
+}
+
+/*courses page*/
+.gallery{
+  border: 3px solid black;
+  background-color: orange;
+  border-radius: 20px;
+  width: 315px;
+  display: inline-block;
+  margin: 10px;
+  margin-left: 0px;
+}
+.gallery pre{
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+}
+.course{
+  border: 3px solid orangered;
+  background-color: black;
+  display: block;
+  border-radius: 20px;
+}
+.course h3{
+  color: whitesmoke;
+  text-align: center;
+}
+.course p{
+  color: whitesmoke;
+  text-align: center;
+}
+.course ul{
+  color: whitesmoke;
+}
+.course li{
+  color: whitesmoke;
+}
+.exam{
+  display: inline-block;
+  gap: 30px;
+  width: 100px;
+  height: 100px;
+  
+}
+.courseicon pre{
+  position: absolute;
+  bottom: -60%;
+}
+/*contact page*/
+#img1{
+  float: left;
+}
+#img2{
+  float: right;
+}
+#main1{
+  text-align: center;
+  font-size: 45px;
+}

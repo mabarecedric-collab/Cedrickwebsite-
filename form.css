@@ -1,0 +1,23 @@
+body{
+  text-align: left;
+}
+form input{
+  padding: 10px;
+  border: 3px gold outset;
+  border-radius: 15px;
+}
+form label{
+  font-size: 25px;
+  font-weight: bold;
+  color: darkorange;
+}
+form select{
+  padding: 10px;
+  width: 20%;
+  border: 3px goldoutset;
+  border-radius: 15px;
+}
+body{
+background:linear-gradient(aqua,black);
+background-repeat: no-repeat;
+}
